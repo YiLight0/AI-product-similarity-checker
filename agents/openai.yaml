@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Product Similarity Checker"
+  short_description: "Prior-art scans for AI product ideas"
+  default_prompt: "Use $ai-product-similarity-checker to analyze this AI product idea for prior-art overlap, repeated patterns, novelty risk, and differentiation opportunities."
+
+policy:
+  allow_implicit_invocation: true
